@@ -1,5 +1,11 @@
 # Kitchen Perfumery: La Vie Est Belle-inspired EDP
 
+![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b.svg)
+![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/khaliefk/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/rank.svg)
+![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/khaliefk/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/reward.svg)
+
+Bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b
+
 A short DIY perfume recipe built only from the public notes of
 La Vie Est Belle: blackcurrant and pear on top; iris, jasmine and
 orange blossom in the heart; praline, vanilla, patchouli and tonka
