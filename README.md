@@ -1,4 +1,4 @@
-# Kitchen Perfumery: La Vie Est Belle-inspired EDP
+# Kitchen Perfumery: La Vie Est Belle-inspired perfume
 
 [![make.fun](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
 [![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/khaliefk/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
@@ -6,18 +6,15 @@
 
 Bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b
 
-A short DIY perfume recipe built only from the public notes of
-La Vie Est Belle: blackcurrant and pear on top; iris, jasmine and
-orange blossom in the heart; praline, vanilla, patchouli and tonka
-in the base.
-
-The batch is 30.0g at 20% fragrance oils (6.0g oils + 24.0g
-perfumer's alcohol), with every weight rounded to 0.1g so a normal
-kitchen scale can weigh it. Layer shares are given as percentages
-of the oil blend (top 15%, heart 32%, base 53%), the alcohol goes
-in in two 12.0g stages with a 24h rest between them, and there is
-a small correction step if the result is too sweet after the
-14-day maceration. The recipe closes with a patch-test safety note.
+A 50.0g beginner batch at 20% cosmetic fragrance oils, built only
+from the public notes of La Vie Est Belle: pear and blackcurrant on
+top (15% of the oils), iris, jasmine and orange blossom in the heart
+(35%), praline, vanilla, tonka bean and patchouli in the base (50%).
+Oils total 10.0g and perfumer's alcohol is 40.0g; the smallest weight
+is 0.5g, so every ingredient can be weighed on a 0.1g kitchen scale
+without a large rounding error. The recipe gives numbered mixing
+steps, a 21-day maceration with a paper-strip check, and closes with
+a patch-test note.
 
 ## Run
 

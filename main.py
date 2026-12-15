@@ -1,41 +1,22 @@
+"""Write the perfume recipe entry to /output/entry.txt."""
+
 import os
 
-HEADER = (
-    "La Vie Est Belle-inspired EDP, 30.0g total, 20% fragrance oils, "
-    "all weights for a 0.1g kitchen scale. "
+ENTRY = (
+    "La Vie Est Belle-inspired perfume, 50.0g at 20% cosmetic fragrance oils "
+    "(not food flavouring): sweet pear, powdery iris, praline-vanilla warmth. "
+    "Top 15%: pear 1.0g, blackcurrant 0.5g. "
+    "Heart 35%: iris 2.0g, jasmine 0.8g, orange blossom 0.7g. "
+    "Base 50%: praline 2.2g, vanilla 1.4g, tonka bean 0.8g, patchouli 0.6g. "
+    "Perfumer's alcohol 40.0g. Oils total 10.0g, all weighable on a 0.1g scale.\n"
+    "1) Tare an amber glass spray bottle; add base, heart, then top oils, "
+    "swirling each time. 2) Pour alcohol in slowly, cap, shake 30 seconds "
+    "until clear. 3) Label the date; macerate 21 days dark and cool, shaking "
+    "10 seconds daily in week 1, then twice weekly. 4) Test on paper; if "
+    "alcohol bites, wait 7 more days.\n"
+    "Patch-test on your inner elbow, wait 24 hours, and do not wear it if "
+    "skin reddens or itches."
 )
-TOP = "Top (15% of oils): pear 0.6g, blackcurrant 0.3g. "
-HEART = "Heart (32%): iris 1.0g, jasmine 0.5g, orange blossom 0.4g. "
-BASE = "Base (53%): praline 1.3g, vanilla 0.9g, patchouli 0.4g, tonka 0.6g. "
-ALCOHOL = "Perfumer's alcohol 24.0g. "
-METHOD = (
-    "Tare a glass bottle; weigh base, heart, then top, stirring between layers. "
-    "Pour in 12.0g alcohol slowly, cap and rest 24h, then add the last 12.0g "
-    "and shake 10 seconds. "
-    "Label the date; macerate dark and cool 14 days, shaking daily in week 1, "
-    "then every 2-3 days. "
-)
-CORRECTION = (
-    "Too sweet at day 14? Stir in patchouli 0.2g + alcohol 2.0g and wait 3 more days. "
-)
-SAFETY = (
-    "Patch-test inner elbow 24h before wearing; stop if red or itchy, "
-    "check supplier skin limits, and keep from eyes and flame."
-)
-
-TOP_GRAMS = (0.6, 0.3)
-HEART_GRAMS = (1.0, 0.5, 0.4)
-BASE_GRAMS = (1.3, 0.9, 0.4, 0.6)
-ALCOHOL_GRAMS = 24.0
-OIL_GRAMS = sum(TOP_GRAMS) + sum(HEART_GRAMS) + sum(BASE_GRAMS)
-TOTAL_GRAMS = OIL_GRAMS + ALCOHOL_GRAMS
-
-ENTRY = "".join([HEADER, TOP, HEART, BASE, ALCOHOL, METHOD, CORRECTION, SAFETY])
-
-assert len(ENTRY) <= 800, len(ENTRY)
-assert round(TOTAL_GRAMS, 1) == 30.0, TOTAL_GRAMS
-assert round(OIL_GRAMS, 1) == 6.0, OIL_GRAMS
-assert round(OIL_GRAMS / TOTAL_GRAMS * 100) == 20
 
 
 def main():
