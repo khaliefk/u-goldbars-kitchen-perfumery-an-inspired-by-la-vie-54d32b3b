@@ -1,8 +1,11 @@
-"""Write the perfume recipe entry to /output/entry.txt."""
+"""Emit the 50g La Vie Est Belle-inspired perfume recipe."""
 
 import os
 
-ENTRY = (
+# 50.0g batch: 10.0g fragrance oils (20%) + 40.0g perfumer's alcohol.
+# Oil split is top 15% / heart 35% / base 50%, every weight >= 0.5g
+# so a 0.1g kitchen scale can weigh it without big rounding error.
+RECIPE = (
     "La Vie Est Belle-inspired perfume, 50.0g at 20% cosmetic fragrance oils "
     "(not food flavouring): sweet pear, powdery iris, praline-vanilla warmth. "
     "Top 15%: pear 1.0g, blackcurrant 0.5g. "
@@ -19,14 +22,14 @@ ENTRY = (
 )
 
 
-def main():
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(output_dir, exist_ok=True)
-    path = os.path.join(output_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(ENTRY)
-    print(f"wrote {path} ({len(ENTRY)} chars)")
+def write_entry():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    target = os.path.join(out_dir, "entry.txt")
+    with open(target, "w", encoding="utf-8") as handle:
+        handle.write(RECIPE)
+    print(f"wrote {target} ({len(RECIPE)} chars)")
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
